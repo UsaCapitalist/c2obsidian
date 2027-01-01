@@ -12,8 +12,10 @@ pip install libclang
 ```
 
 با این نسخه از کتابخانه و پایتون کار کردم :
-libclang-18.1.1
-Python 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)] on win32
+
+`libclang-18.1.1`
+
+`Python 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)] on win32`
 
 ## هشدار صلب مسولیت
 این یک ابزار R&D شخصی بود که با کلاد آنتروپیک مدل Sonnet 5.6 - LOW پیاده کردم.
